@@ -1,0 +1,11 @@
+#include<stdio.h>
+int main() {
+    int n;
+    int sum;
+    for (int i=2;i<=10;i++) {
+        sum=i+i;
+        printf("%d\n",sum);
+    }
+
+    return 0;
+}
