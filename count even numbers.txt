@@ -1,0 +1,14 @@
+#include<stdio.h>
+int main() {
+    int digit,n,evencount=0;
+    scanf("%d",&n);
+    for (;n>0;n/=10) {
+        digit=n%10;
+        if (digit%2==0) {
+            evencount++;
+        }
+    }
+        printf("%d",evencount);
+
+    return 0;
+}
